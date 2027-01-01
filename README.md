@@ -2,11 +2,11 @@
 
 ### Software Engineer · Building Full-Stack & AI-Powered Web Applications
 
-I'm an Electronic and Computer Engineering student who enjoys turning practical problems into useful software. I work across the stack—from responsive interfaces to APIs, data, and AI integrations—and I care about making applications clear, reliable, and pleasant to use.
+I'm an Electronic and Computer Engineering student, I enjoy turning practical problems into useful software. I work across the stack, from responsive interfaces to APIs, data, and AI integrations and I care about making applications clear and reliable to use.
 
 - 🔭 Building full-stack web products and AI-powered tools
 - 🧠 Interested in application architecture, engineering problem-solving, and thoughtful UX
-- 🛠️ Learning by shipping projects, documenting decisions, and improving what I build
+- 🛠️ Learning by shipping projects, I  document decisions and steps used, improving what I build
 - 🌍 Based in Nigeria
 
 ## 🧰 Technologies & Tools
